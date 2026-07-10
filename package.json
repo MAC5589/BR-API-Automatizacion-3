@@ -1,0 +1,24 @@
+{
+  "name": "library-api-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Functional and integrated CRUD API tests using Playwright TypeScript and Karate DSL",
+  "scripts": {
+    "test": "npm run test:playwright",
+    "test:playwright": "playwright test",
+    "test:playwright:functional": "playwright test tests/functional",
+    "test:playwright:integration": "playwright test tests/integration",
+    "test:playwright:add": "playwright test tests/functional/add-book.spec.ts",
+    "test:playwright:get": "playwright test tests/functional/get-book.spec.ts",
+    "test:playwright:delete": "playwright test tests/functional/delete-book.spec.ts",
+    "report:playwright": "playwright show-report reports/playwright",
+    "clean": "rimraf reports test-results target"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^24.0.0",
+    "dotenv": "^17.2.0",
+    "rimraf": "^6.0.1",
+    "typescript": "^7.0.0"
+  }
+}
